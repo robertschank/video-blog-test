@@ -1,7 +1,7 @@
 # Edit this file first. Leave a value blank ("") to hide that feature.
 
 title: Your Site Name
-description: One line about what you make.
+description: .
 
 # Your site's address.
 # If your repository is named yourname.github.io, leave baseurl blank.
@@ -23,7 +23,7 @@ nav:
 
 # Tips. Any link works: a Stripe Payment Link, Ko-fi, Liberapay, PayPal and so on.
 support:
-  tip_link: ""
+  tip_link: "[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/R6R41NJD96)"
   tip_label: Leave a tip
   manage_link: ""      # optional, for example your Stripe customer portal link
 
