@@ -9,8 +9,8 @@ description: Montessori education
 url: "https://bobsjournalclub.com"
 baseurl: "/video-blog-test"
 
-author: Tipai Adolescent Program
-  name: Your Name
+author:
+  name: Tipai Adolescent Program
   tagline: Montessori education
   photo: ""            # for example /assets/profile.jpg (upload the image into the assets folder)
 
