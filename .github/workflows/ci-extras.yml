@@ -1,0 +1,45 @@
+name: Temporary build preview
+on:
+  push:
+    branches: [ci-extras]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+      - name: Build the variant (Ko-fi, serif, dark, custom accent)
+        run: |
+          cat > /tmp/variant.yml <<'EOT'
+          baseurl: ""
+          support:
+            tip_link: "https://example.com/tip"
+            kofi:
+              page: "testpage"
+              text: "Buy me a coffee"
+              color: "#e05a4f"
+          email_list:
+            form_action: "https://example.com/subscribe"
+          look:
+            font: serif
+            accent_color: "#8a3b2f"
+            dark_mode: dark
+          EOT
+          bundle exec jekyll build --config _config.yml,/tmp/variant.yml -d /tmp/variant
+      - name: Build the default site
+        run: bundle exec jekyll build -d _site
+      - name: Publish both builds to ci-built-site
+        run: |
+          cp -r /tmp/variant _site/variant
+          cd _site
+          git init -q -b ci-built-site
+          git config user.name ci
+          git config user.email ci@example.com
+          git add -A
+          git commit -q -m "built site"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" ci-built-site
