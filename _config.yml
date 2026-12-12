@@ -23,9 +23,16 @@ nav:
 
 # Tips. Any link works: a Stripe Payment Link, Ko-fi, Liberapay, PayPal and so on.
 support:
-  tip_link: "[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/R6R41NJD96)"
+  tip_link: ""
   tip_label: Leave a tip
   manage_link: ""      # optional, for example your Stripe customer portal link
+
+  # Ko-fi button (optional). If you fill in page, it replaces the tip button above.
+  # It shows Ko-fi's own button with their logo. You choose the text and color.
+  kofi:
+    page: "R6R41NJD96"  # the part after ko-fi.com/ , for example yourname
+    text: Support me on Ko-fi
+    color: "#29abe0"
 
 # Email list. Paste the form address from your email service's embed form.
 email_list:
@@ -40,6 +47,14 @@ rough_cuts:
   tag: rough-cuts
   label: Rough cuts
   note: Everything here is public. These videos just stay off the main page.
+
+
+# ---- Optional extras. Skip these; the defaults are fine. ----
+look:
+  font: helvetica        # helvetica, serif or system
+  accent_color: ""       # for example "#2f5d50". Pick a dark color so white button text stays readable. Blank keeps the default.
+  dark_mode: auto        # auto follows the visitor's device; or light, or dark
+
 
 # ---- Nothing below needs changing ----
 permalink: /videos/:title/
