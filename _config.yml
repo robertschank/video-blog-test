@@ -1,7 +1,7 @@
 # Edit this file first. Leave a value blank ("") to hide that feature.
 
-title: Your Site Name
-description: .
+title: Tipai Adolescent Program
+description: Montessori education
 
 # Your site's address.
 # If your repository is named yourname.github.io, leave baseurl blank.
@@ -9,9 +9,9 @@ description: .
 url: "https://bobsjournalclub.com"
 baseurl: "/video-blog-test"
 
-author:
+author: Tipai Adolescent Program
   name: Your Name
-  tagline: A sentence about what you make.
+  tagline: Montessori education
   photo: ""            # for example /assets/profile.jpg (upload the image into the assets folder)
 
 # Sidebar menu. A Support link is added automatically when _data/tiers.yml has tiers.
@@ -31,7 +31,7 @@ support:
   # It shows Ko-fi's own button with their logo. You choose the text and color.
   kofi:
     page: "R6R41NJD96"  # the part after ko-fi.com/ , for example yourname
-    text: Support me on Ko-fi
+    text: Support our work on Ko-fi
     color: "#29abe0"
 
 # Email list. Paste the form address from your email service's embed form.
