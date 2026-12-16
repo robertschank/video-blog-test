@@ -36,9 +36,9 @@ support:
 
 # Email list. Paste the form address from your email service's embed form.
 email_list:
-  form_action: ""
-  field_name: email    # the name of the email field in your service's embed code
-  hidden_fields: {}    # extra hidden fields from the embed code, for example {embed: "1"}
+  form_action: "https://assets.mailerlite.com/jsonp/2872779/forms/207034961609360577/subscribe"
+  field_name: "fields[email]"    # the name of the email field in your service's embed code
+  hidden_fields: {ml-submit: "1", anticsrf: "true"}    # extra hidden fields from the embed code, for example {embed: "1"}
   heading: Email list
   button_label: Subscribe
 
