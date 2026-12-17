@@ -6,8 +6,8 @@ description: Montessori education
 # Your site's address.
 # If your repository is named yourname.github.io, leave baseurl blank.
 # For any other repository name, set baseurl to "/repository-name".
-url: "https://bobsjournalclub.com"
-baseurl: "/video-blog-test"
+url: "https://bobschankcoaching.com"
+baseurl: ""
 
 author:
   name: Tipai Adolescent Program
