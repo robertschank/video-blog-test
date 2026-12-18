@@ -12,7 +12,7 @@ baseurl: ""
 author:
   name: Bob Schank
   tagline: Someone to talk to.
-  photo: ""            # for example /assets/profile.jpg (upload the image into the assets folder)
+  photo: /assets/profile.jpg            # for example /assets/profile.jpg (upload the image into the assets folder)
 
 # Sidebar menu. A url can be a page on this site (/about/) or a full link (https://...), for example a booking page.
 # A Support link is added automatically when you set a tip, Ko-fi or monthly link below.
