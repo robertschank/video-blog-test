@@ -1,7 +1,7 @@
 # Edit this file first. Leave a value blank ("") to hide that feature.
 
-title: Tipai Adolescent Program
-description: Montessori education
+title: Bob Schank
+description: Someone to talk to.
 
 # Your site's address.
 # If your repository is named yourname.github.io, leave baseurl blank.
@@ -10,16 +10,21 @@ url: "https://bobschankcoaching.com"
 baseurl: ""
 
 author:
-  name: Tipai Adolescent Program
-  tagline: Montessori education
+  name: Bob Schank
+  tagline: Someone to talk to.
   photo: ""            # for example /assets/profile.jpg (upload the image into the assets folder)
 
-# Sidebar menu. A Support link is added automatically when you set a tip, Ko-fi or monthly link below.
+# Sidebar menu. A url can be a page on this site (/about/) or a full link (https://...), for example a booking page.
+# A Support link is added automatically when you set a tip, Ko-fi or monthly link below.
 nav:
-  - title: Videos
+  - title: Home
     url: /
   - title: About
     url: /about/
+  - title: Work with me
+    url: /work-with-me/
+  - title: Book a call
+    url: https://calendar.app.google/or1YGTtjW5BRef3M6
 
 # Tips. Any link works: a Stripe Payment Link, Ko-fi, Liberapay, PayPal and so on.
 support:
@@ -33,8 +38,8 @@ support:
   # Ko-fi button (optional). If you fill in page, it replaces the tip button above.
   # It shows Ko-fi's own button with their logo. You choose the text and color.
   kofi:
-    page: "R6R41NJD96"  # the part after ko-fi.com/ , for example yourname
-    text: Support our work on Ko-fi
+    page: "bobschank"  # the part after ko-fi.com/ , for example yourname
+    text: Pay or tip on Ko-fi
     color: "#29abe0"
 
 # Email list. Paste the form address from your email service's embed form.
