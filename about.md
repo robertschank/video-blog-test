@@ -25,3 +25,5 @@ You pay on [Ko-fi &#8599;](https://ko-fi.com/bobschank){:target="_blank" rel="no
 This isn't therapy or medical care. If you're in crisis, please call or text 988 (in the US) or contact local emergency services.
 
 <a class="btn inline" href="https://calendar.app.google/or1YGTtjW5BRef3M6" target="_blank" rel="noopener">Book a call on Google Calendar &#8599;</a>
+
+{% include testimonials.html %}
