@@ -1,0 +1,16 @@
+name: ci-fav
+on: push
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with: {ruby-version: "3.2", bundler-cache: true}
+      - run: |
+          bundle exec jekyll build -d _site/default
+          printf 'favicon: "🌲"\n' > /tmp/a.yml; bundle exec jekyll build --config _config.yml,/tmp/a.yml -d _site/emoji
+          printf 'favicon: "/assets/favicon.png"\n' > /tmp/b.yml; bundle exec jekyll build --config _config.yml,/tmp/b.yml -d _site/img
+          cd _site && git init -q && git checkout -q -b ci-built-site && git add -A && git -c user.name=ci -c user.email=ci@x commit -qm built && git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" ci-built-site
