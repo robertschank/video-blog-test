@@ -28,8 +28,6 @@ nav:
     url: /
   - title: About
     url: /about/
-  - title: Book a call
-    url: https://calendar.app.google/or1YGTtjW5BRef3M6
 
 # Tips. Any link works: a Stripe Payment Link, Ko-fi, Liberapay, PayPal and so on.
 support:
