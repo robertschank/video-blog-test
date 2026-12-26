@@ -8,7 +8,7 @@ Most of what I bring to a conversation I learned by doing the work on myself: jo
 
 ### Working together
 
-We talk. You tell me what's going on, I listen and ask questions. Sometimes we try something: writing about it, questioning a thought that keeps coming back, noticing what your body is doing.
+You tell me what's going on, I listen and ask questions. Sometimes we try something: writing about it, questioning a thought that keeps coming back, or noticing what your body is doing.
 
 **Trying it out.** The first session is free.
 
