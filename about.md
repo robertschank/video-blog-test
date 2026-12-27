@@ -12,7 +12,7 @@ You tell me what's going on, I listen and ask questions. Sometimes we try some e
 
 **Trying it out.** The first session is free.
 
-**After that,** pay what works after the session. Here's a loose guide:
+**After that,** pay what works after the session. Here's a guide:
 
 - $30 if money is tight
 - $50 standard
