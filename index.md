@@ -9,4 +9,4 @@ Questions are welcome at <button type="button" class="reveal-email" data-user="r
 
 [Book a call on Google Calendar &#8599;](https://calendar.app.google/or1YGTtjW5BRef3M6){: .btn .inline target="_blank" rel="noopener"}
 
-Or check out some videos below.
+Details are on the [about page](/about.md). Or check out some videos below.
