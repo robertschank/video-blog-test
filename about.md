@@ -4,11 +4,11 @@ permalink: /about/
 ---
 I'm Bob. I've worked in bars and hospitality, and I wrote software for a few years.
 
-Most of what I bring to a conversation I learned by doing the work on myself: journaling, questioning my thinking, and paying attention to what my body is doing.
+Most of what I bring to a conversation I learned by working on myself: journaling, questioning my thinking, and paying attention to what my body is doing.
 
 ### Working together
 
-You tell me what's going on, I listen and ask questions. Sometimes we try something: writing about it, questioning a thought that keeps coming back, or noticing what your body is doing.
+You tell me what's going on, I listen and ask questions. Sometimes we try some exercises.
 
 **Trying it out.** The first session is free.
 
