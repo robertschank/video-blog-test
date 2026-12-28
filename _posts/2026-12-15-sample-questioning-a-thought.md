@@ -1,5 +1,6 @@
 ---
 title: "Sample: Questioning a thought"
+youtube_id: M7lc1UVf-VE
 tags: [sample, questions]
 description: A placeholder video about a thought that keeps coming back.
 # To show a video, add one of these lines:
